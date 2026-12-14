@@ -125,6 +125,11 @@ ensemble heterogêneo.
 
 ## Reprodutibilidade
 
+> **Notebook passo a passo:** todo o fluxo descrito abaixo também pode ser
+> executado em sequência por [`notebooks/Pipeline_Completo.ipynb`](notebooks/Pipeline_Completo.ipynb),
+> com **Modo Rápido** (padrão, sem GPU, usa `probs/`) e **Modo Completo**
+> (treinamento, requer GPU e `Dataset_Split/`).
+
 ### Caminho 1 — Rápido, sem GPU (segundos)
 
 Reproduz o ensemble a partir das probabilidades já extraídas em `probs/`
