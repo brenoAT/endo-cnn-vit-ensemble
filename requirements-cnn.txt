@@ -1,0 +1,7 @@
+tensorflow==2.10.0
+optuna==4.9.0
+numpy
+pandas
+scikit-learn
+opencv-python
+openpyxl
