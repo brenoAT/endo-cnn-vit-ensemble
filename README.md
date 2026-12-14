@@ -81,14 +81,14 @@ Instruções completas de download e montagem: **[`data/README_data.md`](data/RE
 
 ### Ensemble no conjunto de teste (375 imagens)
 
-| Candidato | F1-macro | IC95% | AUROC | AUPRC |
-|---|---:|---:|---:|---:|
-| **Ensemble — Soft Voting** | **97,33%** | **[95,60; 98,89]** | **99,73%** | **98,94%** |
-| Ensemble — Weighted Voting (5-fold CV) | 96,00% | — | — | — |
-| PiT-Small (ViT, individual) | 96,53% | — | — | — |
-| Swin-Tiny (ViT, individual) | 95,18% | — | — | — |
-| DenseNet121 (CNN, individual) | 94,65% | — | — | — |
-| EfficientNetB1 (CNN, individual) | 94,14% | — | — | — |
+| Candidato | F1-macro | IC95% |
+|---|---:|---:|
+| **Ensemble — Soft Voting** | **97,33%** | **[95,60; 98,89]** |
+| Ensemble — Weighted Voting (5-fold CV) | 96,00% | [93,89; 97,82] |
+| PiT-Small (ViT, individual) | 96,53% | [94,59; 98,20] |
+| Swin-Tiny (ViT, individual) | 95,18% | [92,71; 97,11] |
+| DenseNet121 (CNN, individual) | 94,65% | [92,24; 96,76] |
+| EfficientNetB1 (CNN, individual) | 94,14% | [91,83; 96,36] |
 
 O **Soft Voting** (média aritmética das probabilidades, sem parâmetros a
 calibrar) é o candidato recomendado: supera o melhor modelo individual e não
